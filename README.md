@@ -10,3 +10,11 @@ The home page for my free browser games: https://0nerror.github.io/
 - [The Spire That Fell](https://0nerror.github.io/the-spire-that-fell/): Free old-school fantasy RPG in your browser. A wizard's tower has fallen into the earth, and six doomed peasants must go down into it. How many will come back?
 - [The Hollow Count](https://0nerror.github.io/the-hollow-count/): Free gothic horror RPG in your browser. Follow a desperate letter into a fog-bound valley where the dead do not rest and a vampire lord has waited three hundred years.
 - [Shattered Seas](https://0nerror.github.io/shattered-seas/): Free 3D fantasy sailing and trading game in your browser. Buy low and sell high between elf, dwarf and orc ports, fight corsairs and outrun the kraken.
+
+## License
+
+Free to play, use, copy, share and change, for anything noncommercial. **You may not sell this or use it to make money.** If you share a copy, include the license or a link to it, and keep the copyright notice.
+
+Each game has its own copy of the same license in its repository.
+
+Copyright 2026 0nerror. [PolyForm Noncommercial License 1.0.0](LICENSE.txt). The web fonts are other people's work, loaded from Google Fonts under their own free licenses, and are not covered by this license.
