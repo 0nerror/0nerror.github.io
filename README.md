@@ -12,7 +12,7 @@ The home page for my free browser games: https://0nerror.github.io/
 - [Shattered Seas](https://0nerror.github.io/shattered-seas/): Free 3D fantasy sailing and trading game in your browser. Buy low and sell high between elf, dwarf and orc ports, fight corsairs and outrun the kraken.
 - [Voidfront](https://0nerror.github.io/voidfront/): Free 3D space combat game in your browser. Lead a squadron through four campaigns, take warships apart piece by piece, and decide how the war ends.
 - [Silicon Siege](https://0nerror.github.io/virusfront/): Free real-time strategy game in your browser. Command security programs across a living motherboard, build a base, mine CPU cycles and fight four virus factions. Best on desktop, with a mouse and keyboard.
-- [Dungeon of the Damned](https://0nerror.github.io/dungeon-of-the-damned/): Free gothic card dungeon crawler in your browser. Fight, guard, or slip past what waits in fifteen rooms, and escape with your life.
+- [Dungeon of the Damned](https://0nerror.github.io/dungeon-of-the-damned/): Free gothic card dungeon crawler in your browser. Fight, guard, or slip past what waits below. Four classes from easy to brutal, plus a Classic mode.
 
 ## License
 
