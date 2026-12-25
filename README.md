@@ -13,6 +13,7 @@ The home page for my free browser games: https://0nerror.github.io/
 - [Voidfront](https://0nerror.github.io/voidfront/): Free 3D space combat game in your browser. Lead a squadron through four campaigns, take warships apart piece by piece, and decide how the war ends.
 - [Silicon Siege](https://0nerror.github.io/virusfront/): Free real-time strategy game in your browser. Command security programs across a living motherboard, build a base, mine CPU cycles and fight four virus factions. Best on desktop, with a mouse and keyboard.
 - [Dungeon of the Damned](https://0nerror.github.io/dungeon-of-the-damned/): Free gothic card dungeon crawler in your browser. Fight, guard, or slip past what waits below. Four classes from easy to brutal, plus a Classic mode.
+- [Siegeball](https://0nerror.github.io/siegeball/): Free full-contact fantasy sports game in your browser. Lead five-a-side teams of orcs, dwarves and goblins through ridiculous tackles and trick venues to score with a magical Siegestone. Best on desktop, with a keyboard or gamepad.
 
 ## License
 
